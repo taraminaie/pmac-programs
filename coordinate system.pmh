@@ -1,0 +1,9 @@
+// Include in "Global Includes" folder (inside PMAC Script Language)
+
+&1
+
+// coordinate axes X, Y, and Z are virtual motors
+// Scale: 20,000 counts/mm (defined in the IOC)
+#2->20000X
+#5->20000Y
+#4->20000Z
